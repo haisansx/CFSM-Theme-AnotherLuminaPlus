@@ -204,7 +204,7 @@ function resolveLabelLayout(locs: MapLocation[]): PlacedLocation[] {
   const sorted = [...locs].sort((a, b) => a.x - b.x || a.y - b.y);
 
   for (const loc of sorted) {
-    const labelText = `${loc.name},${loc.servers.length}台`;
+    const labelText = loc.name;
     const { w, h } = estimateBadgeSize(labelText);
 
     const dirVector: Record<LabelPosition, [number, number]> = {
@@ -219,14 +219,14 @@ function resolveLabelLayout(locs: MapLocation[]): PlacedLocation[] {
     ];
 
     const candidates: [number, number][] = [];
-    // Tier 1: close cardinal positions
+    // Tier 1: close cardinal positions with clear gap from the 18px yellow pulse ring
     for (const dir of cardinalOrder) {
       const [vx, vy] = dirVector[dir];
-      const cx = loc.x + vx * (vx !== 0 ? w / 2 + 14 : 0);
-      const cy = loc.y + vy * (vy !== 0 ? h / 2 + 13 : 0);
+      const cx = loc.x + vx * (vx !== 0 ? w / 2 + 18 : 0);
+      const cy = loc.y + vy * (vy !== 0 ? h / 2 + 18 : 0);
       candidates.push([cx, cy]);
     }
-    // Tier 2 & 3: extended radial 8-direction offsets to guarantee zero overlap in dense regions (e.g. Europe)
+    // Tier 2+: extended radial 8-direction offsets to guarantee zero overlap with badges or yellow dots
     const diagDirs: [number, number][] = [
       [0, -1],
       [0.85, -0.7],
@@ -237,7 +237,7 @@ function resolveLabelLayout(locs: MapLocation[]): PlacedLocation[] {
       [-1, 0],
       [-0.85, -0.7]
     ];
-    for (const dist of [34, 54, 76, 98]) {
+    for (const dist of [38, 58, 80, 104, 130]) {
       for (const [vx, vy] of diagDirs) {
         const cx = loc.x + vx * (w / 2 + dist * 0.65);
         const cy = loc.y + vy * (h / 2 + dist * 0.55);
@@ -253,7 +253,7 @@ function resolveLabelLayout(locs: MapLocation[]): PlacedLocation[] {
       const cy = Math.max(HEADER_H + h / 2, Math.min(MAP_H - h / 2 - 8, rawY));
 
       const hitsBadge = placed.some((p) => boxesOverlap(cx, cy, w, h, p.labelX, p.labelY, p.boxW, p.boxH, 6));
-      const hitsDot = locs.some((other) => boxesOverlap(cx, cy, w, h, other.x, other.y, 14, 14, 3));
+      const hitsDot = locs.some((other) => boxesOverlap(cx, cy, w, h, other.x, other.y, 22, 22, 6));
 
       if (!hitsBadge && !hitsDot) {
         chosenX = cx;
@@ -482,7 +482,7 @@ export function ServerWorldMap({ nodes, nameByUuid, className = "" }: ServerWorl
                     onMouseEnter={() => setActiveTooltipKey(loc.key)}
                     onMouseLeave={() => setActiveTooltipKey(null)}
                   >
-                    {loc.name},{loc.servers.length}台
+                    {loc.name}
                   </div>
                 </div>
               );
