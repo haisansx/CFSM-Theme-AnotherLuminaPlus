@@ -445,7 +445,7 @@ export const codeMaps: Record<string, CodeMapItem> = {
     y: 177,
     lon: -95.8608,
     lat: 41.2619,
-    name: '奥马哈',
+    name: '爱荷华',
     country: '美国',
   },
   CGK: {
