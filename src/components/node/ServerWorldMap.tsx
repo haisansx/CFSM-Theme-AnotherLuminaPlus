@@ -47,7 +47,7 @@ const CITY_RULES: CityRule[] = [
   { phrases: ["seattle", "西雅图"], codes: ["sea"], code: "SEA", x: 102, y: 160, name: "西雅图", pos: "top" },
   { phrases: ["las vegas", "拉斯维加斯"], codes: ["las"], code: "LAS", x: 112, y: 198, name: "拉斯维加斯", pos: "right" },
   { phrases: ["salt lake", "盐湖城"], codes: ["slc"], code: "SLC", x: 132, y: 186, name: "盐湖城", pos: "top" },
-  { phrases: ["council bluffs", "iowa", "爱荷华", "康瑟尔布拉夫斯", "omaha"], codes: ["oma"], code: "OMA", x: 178, y: 177, name: "爱荷华", pos: "top" },
+  { phrases: ["council bluffs", "iowa", "lowa", "爱荷华", "康瑟尔布拉夫斯", "omaha"], codes: ["oma"], code: "OMA", x: 178, y: 177, name: "爱荷华", pos: "top" },
   { phrases: ["chicago", "芝加哥"], codes: ["ord", "chi"], code: "ORD", x: 220, y: 175, name: "芝加哥", pos: "top" },
   { phrases: ["new york", "纽约"], codes: ["nyc", "jfk", "ewr"], code: "NYC", x: 280, y: 179, name: "纽约", pos: "right" },
   { phrases: ["ashburn", "virginia", "阿什本", "弗吉尼亚"], codes: ["iad", "ash"], code: "IAD", x: 265, y: 186, name: "阿什本", pos: "right" },
@@ -82,6 +82,7 @@ const CITY_RULES: CityRule[] = [
   { phrases: ["vilnius", "lithuania", "维尔纽斯", "立陶宛"], codes: ["vno", "lt"], code: "VNO", x: 715, y: 132, name: "维尔纽斯", pos: "right" },
   { phrases: ["bucharest", "romania", "布加勒斯特", "罗马尼亚"], codes: ["otp", "ro"], code: "OTP", x: 720, y: 184, name: "布加勒斯特", pos: "right" },
   { phrases: ["sofia", "bulgaria", "索菲亚", "保加利亚"], codes: ["sof", "bg"], code: "SOF", x: 712, y: 190, name: "索菲亚", pos: "bottom" },
+  { phrases: ["novosibirsk", "新西伯利亚", "siberia", "西伯利亚"], codes: ["ovb", "nsk"], code: "OVB", x: 907, y: 132, name: "新西伯利亚", pos: "top" },
   { phrases: ["moscow", "russia", "莫斯科", "俄罗斯"], codes: ["svo", "mow", "ru"], code: "SVO", x: 760, y: 130, name: "莫斯科", pos: "right" },
   { phrases: ["istanbul", "turkey", "伊斯坦布尔", "土耳其"], codes: ["ist", "tr"], code: "IST", x: 726, y: 198, name: "伊斯坦布尔", pos: "bottom" },
 
@@ -446,9 +447,8 @@ export function ServerWorldMap({ nodes, nameByUuid, className = "" }: ServerWorl
                           {loc.servers.map((s, idx) => (
                             <div key={idx} className="flex items-center gap-2 text-xs">
                               <span
-                                className={`w-2 h-2 rounded-full ${
-                                  s.node.online ? "bg-[#34d399]" : "bg-[#ef4444]"
-                                }`}
+                                className={`w-2 h-2 rounded-full ${s.node.online ? "bg-[#34d399]" : "bg-[#ef4444]"
+                                  }`}
                               />
                               <span className="text-white/90">{s.displayName}</span>
                               <span className="text-white/40 text-[11px]">

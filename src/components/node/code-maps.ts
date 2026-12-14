@@ -384,6 +384,14 @@ export const codeMaps: Record<string, CodeMapItem> = {
     name: '莫斯科',
     country: '俄罗斯',
   },
+  OVB: {
+    x: 907,
+    y: 132,
+    lon: 82.9357,
+    lat: 55.0084,
+    name: '新西伯利亚',
+    country: '俄罗斯',
+  },
   OTP: {
     x: 673,
     y: 160,
