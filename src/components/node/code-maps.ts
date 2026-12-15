@@ -88,6 +88,14 @@ export const codeMaps: Record<string, CodeMapItem> = {
     name: '首尔',
     country: '韩国',
   },
+  CCN: {
+    x: 1076,
+    y: 196,
+    lon: 127.7298,
+    lat: 37.8813,
+    name: '春川',
+    country: '韩国',
+  },
   SIN: {
     x: 1000,
     y: 354,

@@ -105,6 +105,7 @@ const CITY_RULES: CityRule[] = [
   { phrases: ["bangkok", "thailand", "曼谷", "泰国"], codes: ["bkk", "th"], code: "BKK", x: 985, y: 296, name: "曼谷", pos: "left" },
   { phrases: ["hanoi", "河内"], codes: ["han"], code: "HAN", x: 998, y: 274, name: "河内", pos: "left" },
   { phrases: ["ho chi minh", "saigon", "胡志明", "西贡"], codes: ["sgn"], code: "SGN", x: 1015, y: 314, name: "胡志明市", pos: "right" },
+  { phrases: ["chuncheon", "ap-chuncheon", "春川"], codes: ["ccn"], code: "CCN", x: 1076, y: 196, name: "春川", pos: "top" },
   { phrases: ["seoul", "korea", "首尔", "韩国"], codes: ["sel", "icn", "kr"], code: "SEL", x: 1070, y: 198, name: "首尔", pos: "top" },
   { phrases: ["beijing", "北京"], codes: ["pek", "bjs"], code: "PEK", x: 1015, y: 178, name: "北京", pos: "top" },
   { phrases: ["shanghai", "上海"], codes: ["pvg", "sha"], code: "PVG", x: 1045, y: 225, name: "上海", pos: "right" },
