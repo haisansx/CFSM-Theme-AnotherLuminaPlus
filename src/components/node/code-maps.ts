@@ -440,6 +440,14 @@ export const codeMaps: Record<string, CodeMapItem> = {
     lon: -6.8498,
     lat: 33.9716,
   },
+  CMN: {
+    name: '卡萨布兰卡',
+    country: '摩洛哥',
+    x: 542,
+    y: 214,
+    lon: -7.5898,
+    lat: 33.5731,
+  },
   IST: {
     x: 676,
     y: 176,
