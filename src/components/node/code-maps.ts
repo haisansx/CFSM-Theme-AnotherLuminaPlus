@@ -537,8 +537,8 @@ export const codeMaps: Record<string, CodeMapItem> = {
     country: '新西兰',
   },
   JNB: {
-    x: 730,
-    y: 486,
+    x: 694,
+    y: 480,
     lon: 28.0473,
     lat: -26.2041,
     name: '约翰内斯堡',

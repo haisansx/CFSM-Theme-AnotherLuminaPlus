@@ -90,7 +90,7 @@ const CITY_RULES: CityRule[] = [
   { phrases: ["dubai", "uae", "迪拜", "阿联酋"], codes: ["dxb", "ae"], code: "DXB", x: 830, y: 252, name: "迪拜", pos: "bottom" },
   { phrases: ["casablanca", "卡萨布兰卡"], codes: ["cmn", "cas"], code: "CMN", x: 542, y: 214, name: "卡萨布兰卡", pos: "left" },
   { phrases: ["rabat", "拉巴特"], codes: ["rba"], code: "RBA", x: 545, y: 212, name: "拉巴特", pos: "bottom" },
-  { phrases: ["johannesburg", "south africa", "约翰内斯堡", "南非"], codes: ["jnb", "za"], code: "JNB", x: 730, y: 486, name: "约翰内斯堡", pos: "bottom" },
+  { phrases: ["johannesburg", "south africa", "约翰内斯堡", "南非"], codes: ["jnb", "za"], code: "JNB", x: 694, y: 480, name: "约翰内斯堡", pos: "bottom" },
 
   // Asia & Oceania
   { phrases: ["mumbai", "孟买"], codes: ["bom"], code: "BOM", x: 874, y: 284, name: "孟买", pos: "bottom" },
