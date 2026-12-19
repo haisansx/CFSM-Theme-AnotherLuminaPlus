@@ -51,6 +51,7 @@ const CITY_RULES: CityRule[] = [
   { phrases: ["chicago", "芝加哥"], codes: ["ord", "chi"], code: "ORD", x: 220, y: 175, name: "芝加哥", pos: "top" },
   { phrases: ["new york", "纽约"], codes: ["nyc", "jfk", "ewr"], code: "NYC", x: 280, y: 179, name: "纽约", pos: "right" },
   { phrases: ["ashburn", "virginia", "阿什本", "弗吉尼亚"], codes: ["iad", "ash"], code: "IAD", x: 265, y: 186, name: "阿什本", pos: "right" },
+  { phrases: ["south carolina", "charleston", "moncks corner", "南卡罗来纳", "南卡"], codes: ["chs", "sc"], code: "CHS", x: 249, y: 212, name: "南卡罗来纳", pos: "right" },
   { phrases: ["atlanta", "亚特兰大"], codes: ["atl"], code: "ATL", x: 225, y: 205, name: "亚特兰大", pos: "bottom" },
   { phrases: ["miami", "迈阿密"], codes: ["mia"], code: "MIA", x: 237, y: 249, name: "迈阿密", pos: "bottom" },
   { phrases: ["dallas", "达拉斯"], codes: ["dfw"], code: "DFW", x: 172, y: 211, name: "达拉斯", pos: "bottom" },

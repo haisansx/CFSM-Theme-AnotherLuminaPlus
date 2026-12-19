@@ -264,6 +264,14 @@ export const codeMaps: Record<string, CodeMapItem> = {
     name: '亚特兰大',
     country: '美国',
   },
+  CHS: {
+    x: 249,
+    y: 212,
+    lon: -79.9311,
+    lat: 32.7765,
+    name: '南卡罗来纳',
+    country: '美国',
+  },
   HNL: {
     x: 28,
     y: 270,
