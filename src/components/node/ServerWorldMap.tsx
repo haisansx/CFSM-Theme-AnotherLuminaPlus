@@ -74,6 +74,7 @@ const CITY_RULES: CityRule[] = [
   { phrases: ["nürnberg", "nurnberg", "nuremberg", "纽伦堡", "netcup"], codes: ["nue"], code: "NUE", x: 610, y: 142, name: "纽伦堡", pos: "bottom" },
   { phrases: ["berlin", "柏林"], codes: ["ber"], code: "BER", x: 620, y: 130, name: "柏林", pos: "right" },
   { phrases: ["zurich", "zürich", "geneva", "switzerland", "苏黎世", "瑞士"], codes: ["zrh", "gva", "ch"], code: "ZRH", x: 598, y: 150, name: "苏黎世", pos: "bottom" },
+  { phrases: ["turin", "torino", "都灵"], codes: ["trn"], code: "TRN", x: 596, y: 155, name: "都灵", pos: "bottom" },
   { phrases: ["milan", "italy", "米兰", "意大利"], codes: ["mxp", "it"], code: "MXP", x: 604, y: 153, name: "米兰", pos: "bottom" },
   { phrases: ["madrid", "spain", "马德里", "西班牙"], codes: ["mad", "es"], code: "MAD", x: 554, y: 180, name: "马德里", pos: "left" },
   { phrases: ["oslo", "norway", "奥斯陆", "挪威"], codes: ["osl", "no"], code: "OSL", x: 616, y: 93, name: "奥斯陆", pos: "top" },

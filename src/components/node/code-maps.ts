@@ -392,6 +392,14 @@ export const codeMaps: Record<string, CodeMapItem> = {
     lon: 9.19,
     lat: 45.4642,
   },
+  TRN: {
+    name: '都灵',
+    country: '意大利',
+    x: 596,
+    y: 155,
+    lon: 7.6869,
+    lat: 45.0703,
+  },
   SVO: {
     x: 704,
     y: 115,
