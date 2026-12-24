@@ -46,6 +46,7 @@ const CITY_RULES: CityRule[] = [
   { phrases: ["los angeles", "洛杉矶"], codes: ["la", "lax"], code: "LAX", x: 102, y: 211, name: "洛杉矶", pos: "bottom" },
   { phrases: ["seattle", "西雅图"], codes: ["sea"], code: "SEA", x: 102, y: 160, name: "西雅图", pos: "top" },
   { phrases: ["las vegas", "拉斯维加斯"], codes: ["las"], code: "LAS", x: 112, y: 198, name: "拉斯维加斯", pos: "right" },
+  { phrases: ["phoenix", "arizona", "凤凰城", "菲尼克斯", "亚利桑那"], codes: ["phx"], code: "PHX", x: 122, y: 213, name: "凤凰城", pos: "bottom" },
   { phrases: ["salt lake", "盐湖城"], codes: ["slc"], code: "SLC", x: 132, y: 186, name: "盐湖城", pos: "top" },
   { phrases: ["council bluffs", "iowa", "lowa", "爱荷华", "康瑟尔布拉夫斯", "omaha"], codes: ["oma"], code: "OMA", x: 178, y: 177, name: "爱荷华", pos: "top" },
   { phrases: ["chicago", "芝加哥"], codes: ["ord", "chi"], code: "ORD", x: 220, y: 175, name: "芝加哥", pos: "top" },

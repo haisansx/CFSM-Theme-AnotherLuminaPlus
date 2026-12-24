@@ -184,6 +184,14 @@ export const codeMaps: Record<string, CodeMapItem> = {
     name: '拉斯维加斯',
     country: '美国',
   },
+  PHX: {
+    x: 122,
+    y: 213,
+    lon: -112.074,
+    lat: 33.4484,
+    name: '凤凰城',
+    country: '美国',
+  },
   SLC: {
     x: 111,
     y: 189,
